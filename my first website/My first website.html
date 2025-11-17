@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My First Website</title>
+</head>
+<body>
+  <!-- Header Section -->
+  <header>
+    <h1>My First Website</h1>
+    <nav>
+      <a href="#about">About</a> <b>|</b>
+      <a href="#learning">What I Learned</a> <b>|</b>
+      <a href="#contact">Contact</a>
+</nav>
+  </header>
+
+  <hr>
+
+  <!-- Main Content -->
+  <main>
+    <!-- About Section -->
+    <section id="about">
+      <h2>About This Page</h2>
+      <p>This page was created as part of my HTML assignment. I learned about 
+        <strong>the Internet</strong>, <em>domains</em>, <u>URLs</u>, and 
+        how to write HTML code using Visual Studio Code.</p>
+      <p>Below are some of the tags I practiced with in class today.</p>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+      <h2>Gallery</h2>
+      <p>This is an image I downloaded from Pixabay and placed inside the <code>images/</code> folder.</p>
+      <img src="images/golden-7666646_1280.jpg" alt="A Christmass tree decoration" width="400">
+      <p>I used it to practice inserting images into a webpage and adding<code>alt</code> attribute for text accessibility!</p>
+    </section>
+
+    <!-- Learning Section with Lists -->
+    <section id="learning">
+      <h2>What I Learned</h2>
+      <p>Here are some of the HTML tags we practiced:</p>
+
+      <h3>Unordered List</h3>
+      <ul>
+        <li>&lt;h1&gt; to &lt;h6&gt; -- Headings</li>
+        <li>&lt;p&gt; -- Paragraphs</li>
+        <li>&lt;a&gt; -- Links</li>
+        <li>&lt;img&gt; -- Images</li>
+        <li>&lt;ul&gt; / &lt;ol&gt; / &lt;li&gt; -- Lists</li>
+      </ul>
+
+      <h3>Ordered List</h3>
+<ol>
+        <li>Open VS Code</li>
+        <li>Create index.html</li>
+        <li>Write HTML code</li>
+        <li>Save and view in browser</li>
+      </ol>
+
+      <!-- Table Section -->
+      <h3>Sample Table</h3>
+      <p>This table shows people in our HTML class and their roles:</p>
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Role</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Joan</td>
+            <td>Instructor</td>
+          </tr>
+          <tr>
+            <tr>
+            <td>Mercy</td>
+            <td>Learner</td>
+          </tr>
+          <tr>
+            <td>Shali</td>
+            <td>Learner</td>
+          </tr>
+          <tr>
+            <td>Mwanapwani</td>
+            <td>Learner</td>
+          </tr>
+          <tr>
+            <td>Immaculate</td>
+            <td>Learner</td>
+          </tr>
+          <tr>
+            <td>Abby</td>
+            <td>Learner</td>
+          </tr>
+          <tr>
+            <td>Miski</td>
+            <td>Learner</td>
+          </tr>
+            <td>Salome</td>
+            <td>Learner</td>
+          </tr>
+          <tr>
+            <td>Angela</td>
+            <td>Learner</td>
+          </tr>
+          <tr>
+            <td>Sharon</td>
+            <td>Learner</td>
+          </tr>
+          <tr>
+            <td>Linda</td>
+            <td>Learner</td>
+          </tr>
+          <tr>
+            <td>Samantha</td>
+            <td>Learner</td>
+          </tr>
+          <tr>
+            <td>Farida</td>
+            <td>Learner</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Blockquote and Code Example -->
+      <h3>Blockquote Example</h3>
+      <blockquote cite="https://www.w3.org">
+        "The World Wide Web (W3) is an information space where documents and other web resources 
+        are identified by URLs, interlinked by hyperlinks, and accessible via the Internet."
+      </blockquote>
+
+      <h3>Code Example</h3>
+<pre><code>&lt;img src="images/photo.jpg" alt="description"&gt;</code></pre>
+
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact">
+      <h2>Contact Form</h2>
+      <p>Use the form below to send a message.</p>
+      <form action="#" method="get">
+        <label for="name">Name:</label><br>
+        <input id="name" name="name" type="text" placeholder="Your name"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input id="email" name="email" type="email" placeholder="Your email"><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" placeholder="Write something here..."></textarea><br><br>
+
+        <label for="course">Course:</label><br>
+        <select id="course" name="course">
+          <option value="html">HTML</option>
+          <option value="css">CSS</option>
+          <option value="js">JavaScript</option>
+        </select><br><br>
+        <button type="submit" style="background-color: rgb(127, 127, 228); color: rgb(0, 0, 0); padding: 8px 16px; border: none; border-radius: 5px;">
+  Send
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <hr>
+
+  <!-- Footer -->
+<footer>
+  <p>&copy; 2025 | Created by <strong>Samantha Akinyi</strong></p>
+  <p>Learning HTML • Building skills • Growing every day</p>
+</footer>
+</body>
+</html>
